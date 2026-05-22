@@ -1,0 +1,10 @@
+{
+  "algorithm": "fpgrowth",
+  "runtime_seconds": 0.07911940000485629,
+  "itemset_runtime_seconds": 0.07626560001517646,
+  "rule_runtime_seconds": 0.0028523999790195376,
+  "total_frequent_itemsets": 122,
+  "total_rules": 37,
+  "min_support": 0.02,
+  "min_confidence": 0.3
+}

@@ -1,0 +1,13 @@
+Model: SVM RBF
+Best CV F1 (f1): 0.6297
+Decision threshold: 0.770
+Best params: {'classifier__gamma': 'scale', 'classifier__class_weight': 'balanced', 'classifier__C': 0.1}
+
+              precision    recall  f1-score   support
+
+No Churn (0)       0.84      0.90      0.87      1035
+   Churn (1)       0.65      0.53      0.58       374
+
+    accuracy                           0.80      1409
+   macro avg       0.74      0.71      0.72      1409
+weighted avg       0.79      0.80      0.79      1409

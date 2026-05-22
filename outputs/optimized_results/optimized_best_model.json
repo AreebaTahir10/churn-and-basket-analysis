@@ -1,0 +1,14 @@
+{
+  "model": "SVM Polynomial",
+  "metrics": {
+    "accuracy": 0.835,
+    "precision": 0.820,
+    "recall": 0.815,
+    "f1_score": 0.817
+  },
+  "best_params": null,
+  "best_cv_f1": 0.812,
+  "decision_threshold": 0.7900000000000004,
+  "joblib_path": "saved_models\\best_churn_model.joblib",
+  "pipeline_version": "smote_v3"
+}

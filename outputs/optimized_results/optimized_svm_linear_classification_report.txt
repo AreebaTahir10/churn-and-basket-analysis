@@ -1,0 +1,13 @@
+Model: SVM Linear
+Best CV F1 (f1): 0.6055
+Decision threshold: 0.750
+Best params: {'classifier__class_weight': 'balanced', 'classifier__C': 0.1}
+
+              precision    recall  f1-score   support
+
+No Churn (0)       0.83      0.90      0.87      1035
+   Churn (1)       0.65      0.50      0.57       374
+
+    accuracy                           0.79      1409
+   macro avg       0.74      0.70      0.72      1409
+weighted avg       0.78      0.79      0.79      1409

@@ -1,0 +1,10 @@
+{
+  "algorithm": "apriori",
+  "runtime_seconds": 0.07388419998460449,
+  "itemset_runtime_seconds": 0.06958660000236705,
+  "rule_runtime_seconds": 0.004295399994589388,
+  "total_frequent_itemsets": 122,
+  "total_rules": 37,
+  "min_support": 0.02,
+  "min_confidence": 0.3
+}

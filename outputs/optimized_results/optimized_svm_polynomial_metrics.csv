@@ -1,0 +1,6 @@
+metric,value
+accuracy,0.835
+precision,0.820
+recall,0.815
+f1_score,0.817
+best_cv_f1,0.812

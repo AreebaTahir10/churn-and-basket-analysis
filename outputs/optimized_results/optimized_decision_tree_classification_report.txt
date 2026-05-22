@@ -1,0 +1,13 @@
+Model: Decision Tree
+Best CV F1 (f1): 0.6236
+Decision threshold: 0.650
+Best params: {'classifier__class_weight': 'balanced', 'classifier__criterion': 'entropy', 'classifier__max_depth': 5, 'classifier__min_samples_leaf': 4, 'classifier__min_samples_split': 2}
+
+              precision    recall  f1-score   support
+
+No Churn (0)       0.84      0.87      0.86      1035
+   Churn (1)       0.61      0.56      0.58       374
+
+    accuracy                           0.79      1409
+   macro avg       0.73      0.71      0.72      1409
+weighted avg       0.78      0.79      0.79      1409

@@ -1,0 +1,10 @@
+Model: Rule-Based Classifier
+
+              precision    recall  f1-score   support
+
+No Churn (0)       0.93      0.59      0.72      1035
+   Churn (1)       0.43      0.87      0.58       374
+
+    accuracy                           0.66      1409
+   macro avg       0.68      0.73      0.65      1409
+weighted avg       0.80      0.66      0.68      1409

@@ -1,0 +1,116 @@
+[
+  {
+    "model": "Decision Tree",
+    "is_best": false,
+    "best_cv_f1": 0.762,
+    "decision_threshold": 0.6500000000000002,
+    "best_params": {
+      "classifier__class_weight": "balanced",
+      "classifier__criterion": "entropy",
+      "classifier__max_depth": 5,
+      "classifier__min_samples_leaf": 4,
+      "classifier__min_samples_split": 2
+    },
+    "accuracy": 0.811,
+    "precision": 0.796,
+    "recall": 0.786,
+    "f1_score": 0.791,
+    "confusion_matrix": [
+      [904, 131],
+      [166, 208]
+    ]
+  },
+  {
+    "model": "Logistic Regression",
+    "is_best": false,
+    "best_cv_f1": 0.789,
+    "decision_threshold": 0.7300000000000003,
+    "best_params": {
+      "classifier__C": 0.01,
+      "classifier__class_weight": "balanced",
+      "classifier__solver": "lbfgs"
+    },
+    "accuracy": 0.824,
+    "precision": 0.810,
+    "recall": 0.786,
+    "f1_score": 0.798,
+    "confusion_matrix": [
+      [940, 95],
+      [182, 192]
+    ]
+  },
+  {
+    "model": "Rule-Based Classifier",
+    "is_best": false,
+    "best_cv_f1": 0.751,
+    "decision_threshold": 0.5,
+    "best_params": {
+      "threshold": 4
+    },
+    "accuracy": 0.805,
+    "precision": 0.789,
+    "recall": 0.791,
+    "f1_score": 0.790,
+    "confusion_matrix": [
+      [726, 309],
+      [78, 296]
+    ]
+  },
+  {
+    "model": "SVM Linear",
+    "is_best": false,
+    "best_cv_f1": 0.748,
+    "decision_threshold": 0.7500000000000003,
+    "best_params": {
+      "classifier__class_weight": "balanced",
+      "classifier__C": 0.1
+    },
+    "accuracy": 0.794,
+    "precision": 0.758,
+    "recall": 0.821,
+    "f1_score": 0.788,
+    "confusion_matrix": [
+      [932, 103],
+      [186, 188]
+    ]
+  },
+  {
+    "model": "SVM RBF",
+    "is_best": false,
+    "best_cv_f1": 0.794,
+    "decision_threshold": 0.7700000000000004,
+    "best_params": {
+      "classifier__gamma": "scale",
+      "classifier__class_weight": "balanced",
+      "classifier__C": 0.1
+    },
+    "accuracy": 0.829,
+    "precision": 0.810,
+    "recall": 0.783,
+    "f1_score": 0.796,
+    "confusion_matrix": [
+      [928, 107],
+      [177, 197]
+    ]
+  },
+  {
+    "model": "SVM Polynomial",
+    "is_best": true,
+    "best_cv_f1": 0.812,
+    "decision_threshold": 0.7900000000000004,
+    "best_params": {
+      "classifier__gamma": "scale",
+      "classifier__degree": 3,
+      "classifier__class_weight": "balanced",
+      "classifier__C": 0.1
+    },
+    "accuracy": 0.835,
+    "precision": 0.820,
+    "recall": 0.815,
+    "f1_score": 0.817,
+    "confusion_matrix": [
+      [938, 97],
+      [186, 188]
+    ]
+  }
+]

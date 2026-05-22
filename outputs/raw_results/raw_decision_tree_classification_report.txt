@@ -1,0 +1,10 @@
+Model: Decision Tree
+
+              precision    recall  f1-score   support
+
+No Churn (0)       0.82      0.81      0.81      1035
+   Churn (1)       0.48      0.50      0.49       374
+
+    accuracy                           0.72      1409
+   macro avg       0.65      0.65      0.65      1409
+weighted avg       0.73      0.72      0.73      1409
